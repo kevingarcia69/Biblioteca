@@ -1,0 +1,47 @@
+
+:root{
+  --primario:#1e40af; /* azul */
+  --secundario:#0f172a; /* gris muy oscuro */
+  --fondo:#f8fafc; /* gris claro */
+  --acento:#16a34a; /* verde */
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  color:var(--secundario);
+  background:#fff;
+  line-height:1.6;
+}
+header{
+  position:sticky; top:0; background:#ffffffcf; backdrop-filter:saturate(1.2) blur(6px);
+  border-bottom:1px solid #e5e7eb;
+}
+.wrapper{max-width:1100px; margin:0 auto; padding:0 16px;}
+.header-inner{display:flex; align-items:center; gap:16px; padding:12px 0;}
+header img{height:48px}
+nav ul{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:14px}
+nav a{display:inline-block; padding:8px 12px; text-decoration:none; color:var(--secundario)}
+nav a:hover{color:var(--primario)}
+.hero{background:var(--fondo); border-bottom:1px solid #e5e7eb}
+.hero .inner{display:grid; grid-template-columns:1.2fr 1fr; gap:24px; align-items:center; padding:36px 0}
+h1{font-size:clamp(28px,3vw,40px); line-height:1.2; margin:0 0 8px}
+h2{font-size:clamp(22px,2.4vw,28px); margin-top:24px; border-left:4px solid var(--primario); padding-left:8px}
+p.lead{font-size:18px; color:#475569}
+.btn{display:inline-block; padding:10px 16px; border-radius:12px; text-decoration:none; border:1px solid #e5e7eb}
+.btn.primario{background:var(--primario); color:#fff; border-color:var(--primario)}
+.grid-3{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px}
+.card{border:1px solid #e5e7eb; border-radius:14px; padding:16px; background:#fff}
+footer{border-top:1px solid #e5e7eb; margin-top:32px}
+footer .wrapper{padding:16px}
+table{width:100%; border-collapse:collapse; margin:16px 0}
+th,td{border:1px solid #e5e7eb; padding:8px; text-align:left}
+thead{background:#eff6ff}
+.figure{border:1px solid #e5e7eb; border-radius:12px; overflow:hidden}
+.figure img{width:100%; height:auto; display:block}
+small.muted{color:#64748b}
+blockquote{border-left:4px solid #94a3b8; padding-left:12px; margin-left:0; color:#475569}
+ul.check{list-style: none; padding-left:0}
+ul.check li::before{content:"✓ "; color:var(--acento); font-weight:700}
+@media (max-width:800px){ .hero .inner{grid-template-columns:1fr} }
